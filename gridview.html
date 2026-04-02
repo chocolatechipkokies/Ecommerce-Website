@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Brand - Products Grid View</title>
+  <link rel="stylesheet" href="main.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-top">
+    <a href="index.html" class="logo"><i class="fa-solid fa-bag-shopping"></i> <span>Brand</span></a>
+    <div class="search-bar">
+      <input type="text" placeholder="Search" />
+      <select><option>All category</option></select>
+      <button class="btn-search">Search</button>
+    </div>
+    <div class="header-icons">
+      <a href="#"><i class="fa-regular fa-user"></i><span>Profile</span></a>
+      <a href="#"><i class="fa-regular fa-message"></i><span>Message</span></a>
+      <a href="#"><i class="fa-regular fa-heart"></i><span>Orders</span></a>
+      <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i><span>My cart</span></a>
+    </div>
+  </div>
+  <nav class="header-nav">
+    <div class="nav-left">
+      <a href="#" class="nav-all"><i class="fa-solid fa-bars"></i> All category</a>
+      <a href="#">Hot offers</a>
+      <a href="#">Gift boxes</a>
+      <a href="#">Projects</a>
+      <a href="#">Menu item</a>
+      <a href="#">Help <i class="fa-solid fa-chevron-down"></i></a>
+    </div>
+    <div class="nav-right">
+      <span>English, USD <i class="fa-solid fa-chevron-down"></i></span>
+      <span>Ship to <img src="https://flagcdn.com/16x12/de.png" alt="DE"/> <i class="fa-solid fa-chevron-down"></i></span>
+    </div>
+  </nav>
+</header>
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb">
+  <a href="index.html">Home</a> <i class="fa-solid fa-chevron-right"></i>
+  <a href="#">Clothings</a> <i class="fa-solid fa-chevron-right"></i>
+  <a href="#">Men's wear</a> <i class="fa-solid fa-chevron-right"></i>
+  <span>Summer clothing</span>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="listing-wrapper" style="margin-bottom:24px;">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-section">
+      <div class="sidebar-header">Category <i class="fa-solid fa-chevron-up"></i></div>
+      <ul class="sidebar-list">
+        <li class="active">Mobile accessory</li>
+        <li>Electronics</li>
+        <li>Smartphones</li>
+        <li>Modern tech</li>
+        <li><a href="#">See all</a></li>
+      </ul>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-header">Brands <i class="fa-solid fa-chevron-up"></i></div>
+      <ul class="checkbox-list">
+        <li><input type="checkbox" checked/> Samsung</li>
+        <li><input type="checkbox" checked/> Apple</li>
+        <li><input type="checkbox"/> Huawei</li>
+        <li><input type="checkbox" checked/> Pocco</li>
+        <li><input type="checkbox"/> Lenovo</li>
+        <li><a href="#" style="color:var(--blue);font-size:12px;margin-top:4px;display:block;">See all</a></li>
+      </ul>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-header">Features <i class="fa-solid fa-chevron-up"></i></div>
+      <ul class="checkbox-list">
+        <li><input type="checkbox" checked/> Metallic</li>
+        <li><input type="checkbox"/> Plastic cover</li>
+        <li><input type="checkbox"/> 8GB Ram</li>
+        <li><input type="checkbox"/> Super power</li>
+        <li><input type="checkbox"/> Large Memory</li>
+        <li><a href="#" style="color:var(--blue);font-size:12px;margin-top:4px;display:block;">See all</a></li>
+      </ul>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-header">Price range <i class="fa-solid fa-chevron-down"></i></div>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-header">Condition <i class="fa-solid fa-chevron-down"></i></div>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-header">Ratings <i class="fa-solid fa-chevron-down"></i></div>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-header">Manufacturer <i class="fa-solid fa-chevron-down"></i></div>
+    </div>
+  </aside>
+
+  <!-- LISTING MAIN -->
+  <div class="listing-main">
+    <!-- Header bar -->
+    <div class="listing-header">
+      <p>12,911 items in <strong>Mobile accessory</strong></p>
+      <label class="verified-check"><input type="checkbox"/> Verified only</label>
+      <select class="sort-select"><option>Featured</option><option>Price: Low to High</option><option>Price: High to Low</option><option>Newest</option></select>
+      <div class="view-toggles">
+        <button class="view-btn active" data-view="grid" title="Grid view"><i class="fa-solid fa-grip"></i></button>
+        <a href="listview.html" class="view-btn" title="List view"><i class="fa-solid fa-list"></i></a>
+      </div>
+    </div>
+
+    <!-- Filter tags -->
+    <div class="filter-tags">
+      <span class="filter-tag">Samsung <i class="fa-solid fa-xmark"></i></span>
+      <span class="filter-tag">Apple <i class="fa-solid fa-xmark"></i></span>
+      <span class="filter-tag">Poco <i class="fa-solid fa-xmark"></i></span>
+      <span class="filter-tag">Metallic <i class="fa-solid fa-xmark"></i></span>
+      <span class="filter-tag">4 star <i class="fa-solid fa-xmark"></i></span>
+      <span class="filter-tag">3 star <i class="fa-solid fa-xmark"></i></span>
+      <span class="clear-filter">Clear all filter</span>
+    </div>
+
+    <!-- Product Grid -->
+    <div class="products-grid">
+      <!-- Row 1 -->
+      <a href="detail.html" class="product-card">
+        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        <img src="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=300&auto=format" alt="iPhone"/>
+        <div class="old-price">$128.00</div>
+        <div class="new-price">$99.50</div>
+        <div class="rating"><span class="stars">★★★★☆</span><span>7.5</span></div>
+        <div class="prod-name">GoPro HERO6 4K Action Camera - Black</div>
+      </a>
+      <a href="detail.html" class="product-card">
+        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=300&auto=format" alt="iPhone Blue"/>
+        <div class="old-price">$128.00</div>
+        <div class="new-price">$99.50</div>
+        <div class="rating"><span class="stars">★★★☆☆</span><span>5.9</span></div>
+        <div class="prod-name">GoPro HERO6 4K Action Camera - Black</div>
+      </a>
+      <a href="detail.html" class="product-card">
+        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        <img src="https://images.unsplash.com/photo-1567581935884-3349723552ca?w=300&auto=format" alt="Phone Dark"/>
+        <div class="new-price">$99.50</div>
+        <div class="rating"><span class="stars">★★★★☆</span><span>7.5</span></div>
+        <div class="prod-name">GoPro HERO6 4K Action Camera - Black</div>
+      </a>
+      <!-- Row 2 -->
+      <a href="detail.html" class="product-card">
+        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=300&auto=format" alt="Redmi"/>
+        <div class="old-price">$128.00</div>
+        <div class="new-price">$99.50</div>
+        <div class="rating"><span class="stars">★★★★☆</span><span>7.5</span></div>
+        <div class="prod-name">GoPro HERO6 4K Action Camera - Black</div>
+      </a>
+      <a href="detail.html" class="product-card">
+        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        <img src="https://images.unsplash.com/photo-1495707902641-75cac588d2e9?w=300&auto=format" alt="Camera"/>
+        <div class="old-price">$128.00</div>
+        <div class="new-price">$99.50</div>
+        <div class="rating"><span class="stars">★★★★☆</span><span>7.5</span></div>
+        <div class="prod-name">GoPro HERO6 4K Action Camera - Black</div>
+      </a>
+      <a href="detail.html" class="product-card">
+        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=300&auto=format" alt="Phone"/>
+        <div class="new-price">$99.50</div>
+        <div class="rating"><span class="stars">★★★★☆</span><span>7.5</span></div>
+        <div class="prod-name">GoPro HERO6 4K Action Camera - Black</div>
+      </a>
+      <!-- Row 3 -->
+      <a href="detail.html" class="product-card">
+        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=300&auto=format" alt="Laptop"/>
+        <div class="old-price">$128.00</div>
+        <div class="new-price">$99.50</div>
+        <div class="rating"><span class="stars">★★★★☆</span><span>7.5</span></div>
+        <div class="prod-name">GoPro HERO6 4K Action Camera - Black</div>
+      </a>
+      <a href="detail.html" class="product-card">
+        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&auto=format" alt="Watch"/>
+        <div class="old-price">$128.00</div>
+        <div class="new-price">$99.50</div>
+        <div class="rating"><span class="stars">★★★★☆</span><span>7.5</span></div>
+        <div class="prod-name">GoPro HERO6 4K Action Camera - Black</div>
+      </a>
+      <a href="detail.html" class="product-card">
+        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        <img src="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=300&auto=format" alt="Red Phone"/>
+        <div class="new-price">$99.50</div>
+        <div class="rating"><span class="stars">★★★★☆</span><span>7.5</span></div>
+        <div class="prod-name">GoPro HERO6 4K Action Camera - Black</div>
+      </a>
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination">
+      <select class="per-page"><option>Show 10</option><option>Show 20</option><option>Show 50</option></select>
+      <button class="page-nav-btn"><i class="fa-solid fa-chevron-left"></i></button>
+      <span class="page-number active">1</span>
+      <span class="page-number">2</span>
+      <span class="page-number">3</span>
+      <button class="page-nav-btn"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+  </div>
+</div>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section">
+  <h3>Subscribe on our newsletter</h3>
+  <p>Get daily news on upcoming offers from many suppliers all over the world</p>
+  <div class="newsletter-form">
+    <i class="fa-regular fa-envelope"></i>
+    <input type="email" placeholder="Email"/>
+    <button>Subscribe</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-main">
+    <div class="footer-brand">
+      <div class="logo"><i class="fa-solid fa-bag-shopping"></i> <span>Brand</span></div>
+      <p>Best information about the company goes here but now lorem ipsum is</p>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>About</h4><a href="#">About Us</a><a href="#">Find store</a><a href="#">Categories</a><a href="#">Blogs</a></div>
+    <div class="footer-col"><h4>Partnership</h4><a href="#">About Us</a><a href="#">Find store</a><a href="#">Categories</a><a href="#">Blogs</a></div>
+    <div class="footer-col"><h4>Information</h4><a href="#">Help Center</a><a href="#">Money Refund</a><a href="#">Shipping</a><a href="#">Contact us</a></div>
+    <div class="footer-col"><h4>For users</h4><a href="#">Login</a><a href="#">Register</a><a href="#">Settings</a><a href="#">My Orders</a></div>
+    <div class="footer-col"><h4>Get app</h4>
+      <a href="#" class="app-store"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="App Store"/></a>
+      <a href="#" class="app-store"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play"/></a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2023 Ecommerce.</p>
+    <div class="language-sel"><img src="https://flagcdn.com/16x12/us.png" alt="EN"/> English <i class="fa-solid fa-chevron-up"></i></div>
+  </div>
+</footer>
+
+<!-- PAGE NAVIGATION -->
+<div class="page-nav">
+  <span class="page-nav-label">Pages:</span>
+  <a href="index.html" class="page-btn" title="Home">1</a>
+  <a href="gridview.html" class="page-btn active" title="Grid View">2</a>
+  <a href="listview.html" class="page-btn" title="List View">3</a>
+  <a href="detail.html" class="page-btn" title="Product Detail">4</a>
+  <a href="cart.html" class="page-btn" title="Cart">5</a>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

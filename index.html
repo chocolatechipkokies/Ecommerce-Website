@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Brand - Ecommerce</title>
+  <link rel="stylesheet" href="main.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-top">
+    <a href="index.html" class="logo"><i class="fa-solid fa-bag-shopping"></i> <span>Brand</span></a>
+    <div class="search-bar">
+      <input type="text" placeholder="Search" />
+      <select><option>All category</option></select>
+      <button class="btn-search">Search</button>
+    </div>
+    <div class="header-icons">
+      <a href="#"><i class="fa-regular fa-user"></i><span>Profile</span></a>
+      <a href="#"><i class="fa-regular fa-message"></i><span>Message</span></a>
+      <a href="#"><i class="fa-regular fa-heart"></i><span>Orders</span></a>
+      <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i><span>My cart</span></a>
+    </div>
+  </div>
+  <nav class="header-nav">
+    <div class="nav-left">
+      <a href="#" class="nav-all"><i class="fa-solid fa-bars"></i> All category</a>
+      <a href="#">Hot offers</a>
+      <a href="#">Gift boxes</a>
+      <a href="#">Projects</a>
+      <a href="#">Menu item</a>
+      <a href="#">Help <i class="fa-solid fa-chevron-down"></i></a>
+    </div>
+    <div class="nav-right">
+      <span class="lang-selector">English, USD <i class="fa-solid fa-chevron-down"></i></span>
+      <span class="ship-to">Ship to <img src="https://flagcdn.com/16x12/de.png" alt="DE"/><i class="fa-solid fa-chevron-down"></i></span>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero-section">
+  <div class="hero-categories">
+    <ul>
+      <li class="active">Automobiles</li>
+      <li>Clothes and wear</li>
+      <li>Home interiors</li>
+      <li>Computer and tech</li>
+      <li>Tool, equipments</li>
+      <li>Sports and outdoor</li>
+      <li>Animal and pets</li>
+      <li>Machinery tools</li>
+      <li><a href="#">More category</a></li>
+    </ul>
+  </div>
+  <div class="hero-banner">
+    <!-- Full-width background image -->
+    <img src="https://images.unsplash.com/photo-1468495244123-6c6c332eeece?w=1400&q=80" alt="Electronics" class="hero-img"/>
+    <!-- Text overlaid on top of image -->
+    <div class="hero-text">
+      <p>Latest trending</p>
+      <h2>Electronic<br/>items</h2>
+      <a href="gridview.html" class="btn-learn">Learn more</a>
+    </div>
+  </div>
+  <div class="hero-side">
+    <div class="hero-user">
+      <div class="user-avatar"><i class="fa-regular fa-user"></i></div>
+      <div>
+        <p>Hi, user</p>
+        <small>let's get started</small>
+      </div>
+    </div>
+    <a href="#" class="btn-join">Join now</a>
+    <a href="#" class="btn-login">Log in</a>
+    <div class="promo-box orange">
+      <p>Get US $10 off with a new supplier</p>
+    </div>
+    <div class="promo-box blue">
+      <p>Send quotes with supplier preferences</p>
+    </div>
+  </div>
+</section>
+
+<!-- DEALS SECTION -->
+<section class="deals-section">
+  <div class="container">
+    <div class="deals-header">
+      <div class="deals-title">
+        <h3>Deals and offers</h3>
+        <p>Hygiene equipments</p>
+      </div>
+      <div class="countdown">
+        <div class="time-box"><span class="num">04</span><span class="lbl">Days</span></div>
+        <div class="time-box"><span class="num">13</span><span class="lbl">Hour</span></div>
+        <div class="time-box"><span class="num">34</span><span class="lbl">Min</span></div>
+        <div class="time-box"><span class="num">56</span><span class="lbl">Sec</span></div>
+      </div>
+    </div>
+    <div class="deals-products">
+      <div class="deal-item">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=120&auto=format" alt="Watch"/>
+        <p>Smart watches</p>
+        <span class="badge red">-25%</span>
+      </div>
+      <div class="deal-item">
+        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=120&auto=format" alt="Laptop"/>
+        <p>Laptops</p>
+        <span class="badge red">-15%</span>
+      </div>
+      <div class="deal-item">
+        <img src="https://images.unsplash.com/photo-1495707902641-75cac588d2e9?w=120&auto=format" alt="GoPro"/>
+        <p>GoPro cameras</p>
+        <span class="badge red">-40%</span>
+      </div>
+      <div class="deal-item">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=120&auto=format" alt="Headphones"/>
+        <p>Headphones</p>
+        <span class="badge red">-25%</span>
+      </div>
+      <div class="deal-item">
+        <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=120&auto=format" alt="Canon"/>
+        <p>Canon cameras</p>
+        <span class="badge red">-25%</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOME AND OUTDOOR -->
+<section class="category-section">
+  <div class="container">
+    <div class="category-grid">
+      <div class="cat-banner home-outdoor">
+        <h3>Home and outdoor</h3>
+        <a href="gridview.html" class="btn-source">Source now</a>
+      </div>
+      <div class="cat-items">
+        <a href="detail.html" class="cat-item">
+          <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=80&auto=format" alt="Soft chairs"/>
+          <p>Soft chairs</p>
+          <small>From USD 19</small>
+        </a>
+        <a href="detail.html" class="cat-item">
+          <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=80&auto=format" alt="Sofa"/>
+          <p>Sofa & chair</p>
+          <small>From USD 19</small>
+        </a>
+        <a href="detail.html" class="cat-item">
+          <img src="https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?w=80&auto=format" alt="Kitchen"/>
+          <p>Kitchen dishes</p>
+          <small>From USD 19</small>
+        </a>
+        <a href="detail.html" class="cat-item">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=80&auto=format" alt="Watches"/>
+          <p>Smart watches</p>
+          <small>From USD 19</small>
+        </a>
+        <a href="detail.html" class="cat-item">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=80&auto=format" alt="Mixer"/>
+          <p>Kitchen mixer</p>
+          <small>From USD 100</small>
+        </a>
+        <a href="detail.html" class="cat-item">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=80&auto=format" alt="Blenders"/>
+          <p>Blenders</p>
+          <small>From USD 39</small>
+        </a>
+        <a href="detail.html" class="cat-item">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=80&auto=format" alt="Home appliance"/>
+          <p>Home appliance</p>
+          <small>From USD 19</small>
+        </a>
+        <a href="detail.html" class="cat-item">
+          <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=80&auto=format" alt="Coffee"/>
+          <p>Coffee maker</p>
+          <small>From USD 10</small>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONSUMER ELECTRONICS -->
+<section class="category-section">
+  <div class="container">
+    <div class="category-grid">
+      <div class="cat-banner consumer-electronics">
+        <h3>Consumer electronics and gadgets</h3>
+        <a href="gridview.html" class="btn-source">Source now</a>
+      </div>
+      <div class="cat-items">
+        <a href="detail.html" class="cat-item">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=80&auto=format" alt="Smart watches"/>
+          <p>Smart watches</p>
+          <small>From USD 19</small>
+        </a>
+        <a href="detail.html" class="cat-item">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=80&auto=format" alt="Cameras"/>
+          <p>Cameras</p>
+          <small>From USD 89</small>
+        </a>
+        <a href="detail.html" class="cat-item">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=80&auto=format" alt="Headphones"/>
+          <p>Headphones</p>
+          <small>From USD 10</small>
+        </a>
+        <a href="detail.html" class="cat-item">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=80&auto=format" alt="Smart"/>
+          <p>Smart watches</p>
+          <small>From USD 93</small>
+        </a>
+        <a href="detail.html" class="cat-item">
+          <img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=80&auto=format" alt="Gaming"/>
+          <p>Gaming set</p>
+          <small>From USD 35</small>
+        </a>
+        <a href="detail.html" class="cat-item">
+          <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=80&auto=format" alt="Laptops"/>
+          <p>Laptops & PC</p>
+          <small>From USD 340</small>
+        </a>
+        <a href="detail.html" class="cat-item">
+          <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=80&auto=format" alt="Smartphones"/>
+          <p>Smartphones</p>
+          <small>From USD 19</small>
+        </a>
+        <a href="detail.html" class="cat-item">
+          <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=80&auto=format" alt="Kettle"/>
+          <p>Electric kettle</p>
+          <small>From USD 240</small>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEND QUOTE BANNER -->
+<section class="send-quote-section">
+  <div class="send-quote-left">
+    <h2>An easy way to send requests to all suppliers</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+  </div>
+  <div class="send-quote-form">
+    <h4>Send quote to suppliers</h4>
+    <input type="text" placeholder="What item you need?" />
+    <textarea placeholder="Type more details"></textarea>
+    <div class="form-row">
+      <input type="number" placeholder="Quantity"/>
+      <select><option>Pcs</option></select>
+    </div>
+    <button class="btn-send">Send inquiry</button>
+  </div>
+</section>
+
+<!-- RECOMMENDED ITEMS -->
+<section class="recommended-section">
+  <div class="container">
+    <h3>Recommended items</h3>
+    <div class="rec-grid">
+      <a href="detail.html" class="rec-item">
+        <img src="https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=150&auto=format" alt="T-shirt"/>
+        <p class="price">$10.30</p>
+        <p class="name">T-shirts with multiple colors, for men</p>
+      </a>
+      <a href="detail.html" class="rec-item">
+        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=150&auto=format" alt="Jeans"/>
+        <p class="price">$10.30</p>
+        <p class="name">Jeans shorts for men blue color</p>
+      </a>
+      <a href="detail.html" class="rec-item">
+        <img src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=150&auto=format" alt="Coat"/>
+        <p class="price">$12.50</p>
+        <p class="name">Brown winter coat, medium size</p>
+      </a>
+      <a href="detail.html" class="rec-item">
+        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=150&auto=format" alt="Bag"/>
+        <p class="price">$34.00</p>
+        <p class="name">Jeans bag for travel for men</p>
+      </a>
+      <a href="detail.html" class="rec-item">
+        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=150&auto=format" alt="Wallet"/>
+        <p class="price">$99.00</p>
+        <p class="name">Leather wallet</p>
+      </a>
+      <a href="detail.html" class="rec-item">
+        <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=150&auto=format" alt="Jeans"/>
+        <p class="price">$9.99</p>
+        <p class="name">Canon camera black, 100x zoom</p>
+      </a>
+      <a href="detail.html" class="rec-item">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=150&auto=format" alt="Headset"/>
+        <p class="price">$8.99</p>
+        <p class="name">Headset for gaming with mic</p>
+      </a>
+      <a href="detail.html" class="rec-item">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=150&auto=format" alt="Smartwatch"/>
+        <p class="price">$10.30</p>
+        <p class="name">Smartwatch silver color modern</p>
+      </a>
+      <a href="detail.html" class="rec-item">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=150&auto=format" alt="Wallet"/>
+        <p class="price">$10.30</p>
+        <p class="name">Blue wallet for men leather material</p>
+      </a>
+      <a href="detail.html" class="rec-item">
+        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=150&auto=format" alt="Bag"/>
+        <p class="price">$80.95</p>
+        <p class="name">Jeans bag for travel for men</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- EXTRA SERVICES -->
+<section class="services-section">
+  <div class="container">
+    <h3>Our extra services</h3>
+    <div class="services-grid">
+      <div class="service-item">
+        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=200&auto=format" alt="Source"/>
+        <div class="service-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+        <p>Source from Industry Hubs</p>
+      </div>
+      <div class="service-item">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=200&auto=format" alt="Customize"/>
+        <div class="service-icon"><i class="fa-regular fa-clipboard"></i></div>
+        <p>Customize Your Products</p>
+      </div>
+      <div class="service-item">
+        <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=200&auto=format" alt="Shipping"/>
+        <div class="service-icon"><i class="fa-solid fa-plane"></i></div>
+        <p>Fast, reliable shipping by ocean or air</p>
+      </div>
+      <div class="service-item">
+        <img src="https://images.unsplash.com/photo-1553484771-371a605b060b?w=200&auto=format" alt="Inspection"/>
+        <div class="service-icon"><i class="fa-solid fa-globe"></i></div>
+        <p>Product monitoring and inspection</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUPPLIERS BY REGION -->
+<section class="suppliers-section">
+  <div class="container">
+    <h3>Suppliers by region</h3>
+    <div class="suppliers-grid">
+      <a href="#" class="supplier-item"><img src="https://flagcdn.com/24x18/ae.png" alt="UAE"/> Arabic Emirates<br/><small>shopname.ae</small></a>
+      <a href="#" class="supplier-item"><img src="https://flagcdn.com/24x18/au.png" alt="AU"/> Australia<br/><small>shopname.au</small></a>
+      <a href="#" class="supplier-item"><img src="https://flagcdn.com/24x18/us.png" alt="US"/> United States<br/><small>shopname.us</small></a>
+      <a href="#" class="supplier-item"><img src="https://flagcdn.com/24x18/ru.png" alt="RU"/> Russia<br/><small>shopname.ru</small></a>
+      <a href="#" class="supplier-item"><img src="https://flagcdn.com/24x18/it.png" alt="IT"/> Italy<br/><small>shopname.it</small></a>
+      <a href="#" class="supplier-item"><img src="https://flagcdn.com/24x18/dk.png" alt="DK"/> Denmark<br/><small>shopname.dk</small></a>
+      <a href="#" class="supplier-item"><img src="https://flagcdn.com/24x18/fr.png" alt="FR"/> France<br/><small>shopname.fr</small></a>
+      <a href="#" class="supplier-item"><img src="https://flagcdn.com/24x18/ae.png" alt="UAE"/> Arabic Emirates<br/><small>shopname.ae</small></a>
+      <a href="#" class="supplier-item"><img src="https://flagcdn.com/24x18/gb.png" alt="GB"/> Great Britain<br/><small>shopname.gb</small></a>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section">
+  <h3>Subscribe on our newsletter</h3>
+  <p>Get daily news on upcoming offers from many suppliers all over the world</p>
+  <div class="newsletter-form">
+    <i class="fa-regular fa-envelope"></i>
+    <input type="email" placeholder="Email"/>
+    <button>Subscribe</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-main">
+    <div class="footer-brand">
+      <div class="logo"><i class="fa-solid fa-bag-shopping"></i> <span>Brand</span></div>
+      <p>Best information about the company goes here but now lorem ipsum is</p>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>About</h4>
+      <a href="#">About Us</a><a href="#">Find store</a><a href="#">Categories</a><a href="#">Blogs</a>
+    </div>
+    <div class="footer-col">
+      <h4>Partnership</h4>
+      <a href="#">About Us</a><a href="#">Find store</a><a href="#">Categories</a><a href="#">Blogs</a>
+    </div>
+    <div class="footer-col">
+      <h4>Information</h4>
+      <a href="#">Help Center</a><a href="#">Money Refund</a><a href="#">Shipping</a><a href="#">Contact us</a>
+    </div>
+    <div class="footer-col">
+      <h4>For users</h4>
+      <a href="#">Login</a><a href="#">Register</a><a href="#">Settings</a><a href="#">My Orders</a>
+    </div>
+    <div class="footer-col">
+      <h4>Get app</h4>
+      <a href="#" class="app-store"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="App Store"/></a>
+      <a href="#" class="app-store"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play"/></a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2023 Ecommerce.</p>
+    <div class="language-sel"><img src="https://flagcdn.com/16x12/us.png" alt="EN"/> English <i class="fa-solid fa-chevron-up"></i></div>
+  </div>
+</footer>
+
+<!-- PAGE NAVIGATION -->
+<div class="page-nav">
+  <span class="page-nav-label">Pages:</span>
+  <a href="index.html" class="page-btn active" title="Home">1</a>
+  <a href="gridview.html" class="page-btn" title="Grid View">2</a>
+  <a href="listview.html" class="page-btn" title="List View">3</a>
+  <a href="detail.html" class="page-btn" title="Product Detail">4</a>
+  <a href="cart.html" class="page-btn" title="Cart">5</a>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
